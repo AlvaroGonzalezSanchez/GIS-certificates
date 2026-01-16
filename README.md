@@ -17,6 +17,7 @@ The repository currently includes the following **Esri** course certificates iss
 ## Esri Courses in Progress
 
 There are currently no Esri courses in progress without a certificate.
----
+
+___
 
 *Created and maintained by Álvaro González Sánchez — [Connect on LinkedIn](https://www.linkedin.com/in/GonzalezSanchez/)* 
